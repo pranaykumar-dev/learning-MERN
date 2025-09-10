@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*1.universal selector*/
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            margin-left: 3px;
+
+        }
+
+        /*2.type selector*/
+        p {
+            font-size: 16px;
+            margin-bottom: 10px;
+
+        }
+
+        /*3.class selector*/
+        .highlight {
+            background-color: #4defb4;
+        }
+
+        /*4. ID selector*/
+        #header {
+            background-color: #d57171;
+        }
+
+        /*5.Attribute selector*/
+        input[type="text"] {
+            border: 2px solid rgb(237, 26, 26);
+        }
+
+        /*6.Desendant selector*/
+        article p {
+            /* always read from right to left like p is desendant of article */
+            font-style: italic;
+            background-color: #1a1a1a;
+            color: #ffff;
+            padding: 8px;
+        }
+
+        /*7. Child selector*/
+        div>p {
+            background-color: #4defb4;
+        }
+
+        /*8. Adjacent Sibling Selector*/
+        h1+p {
+            font-weight: bold;
+        }
+
+        /*9. General Sibling Selector */
+        h2~p {
+            color: #d57171;
+        }
+
+        /*10. Pseudo-class selector*/
+
+        a:hover {
+            background-color: #f009b6;
+            text-decoration: none;
+            color: whitesmoke;
+            padding: 5px;
+            margin: 3px;
+        }
+
+        /*11. Pseudo-element selectot */
+        p::first-letter {
+            font-style: bold;
+            font-size: 30px;
+            font-variant: small-caps;
+        }
+
+        /*12. Grouping selector*/
+        h1,
+        h2,
+        h3 {
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 
+            'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans',
+             'Helvetica Neue', sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">This is a header</header>
+    <h1>Main Heading</h1>
+    <p>
+        this paragraph is adjacent to h1 and demonstrates the adjacent sibling selector
+    </p>
+    <p>This is a regular paragraph showing the type selector</p>
+    <p class="highlight">
+        this paragrapg has a highlight class, demonstrating the class selector.
+    </p>
+    <input type="text" placeholder="Enter text here" />
+    <article>
+        <p>
+            this paragraph is inside an article, showing the descendant selector
+        </p>
+    </article>
+
+    <ul>
+        <div>
+            <p>I am a child </p>
+            <p>I am a child</p>
+            <section>
+                <p>I am a Descendant</p>
+            </section>
+            <p>I am a child</p>
+        </div>
+        <h2>Sub Heading</h2>
+        <p>
+            This is a sibling paragraph to h2, demonstrating thr general sibling selector.
+        </p>
+
+        <div>this is a sibling div to h2</div>
+
+        <p>this is a sibling paragraph to h2.</p>
+
+        <a href="#">Hover over me to see the pseudi-class selector in action</a>
+
+        <p>
+            this pseudi-class selector with a styled firstline and first letter.
+        </p>
+
+        <h3>Heading 3</h3>
+
+        <p>
+            this heading h1,h2,h3 use the grouping for consistent fon family.
+        </p>
+
+
+
+</body>
+
+</html>
+
+
+<!-- 1. Universal Selector (*)
+
+👉 Selects everything. Like saying “paint all toys in the room.”
+
+* { color: red; }
+
+2. Type Selector (p, h1, etc.)
+
+👉 Selects by tag name. Like “all chairs should be blue.”
+
+p { color: blue; }
+
+3. Class Selector (.classname)
+
+👉 Selects by group name. Like “all kids in red t-shirts come here.”
+
+.red { color: red; }
+
+4. ID Selector (#idname)
+
+👉 Selects one special thing. Like “the kid with roll number 5.”
+
+#special { color: green; }
+
+5. Attribute Selector ([type="text"])
+
+👉 Selects by property. Like “all toys that need batteries.”
+
+input[type="text"] { border: 2px solid purple; }
+
+6. Descendant Selector (div p)
+
+👉 Finds things inside. Like “chocolates inside the box.”
+
+div p { color: orange; }
+
+7. Child Selector (div > p)
+
+👉 Selects only direct children. Like “only first-level chocolates in the box.”
+
+div > p { color: pink; }
+
+8. Adjacent Sibling Selector (h1 + p)
+
+👉 Selects the next one right after. Like “the student standing just after Rahul.”
+
+h1 + p { font-weight: bold; }
+
+9. General Sibling Selector (h1 ~ p)
+
+👉 Selects all brothers/sisters after. Like “all students standing after Rahul.”
+
+h1 ~ p { text-decoration: underline; }
+
+10. Pseudo-class (:hover, :first-child)
+
+👉 Selects based on special state. Like “when the toy car is running, make it glow.”
+
+button:hover { color: yellow; }
+
+11. Pseudo-element (::before, ::after)
+
+👉 Adds extra part. Like “put a star before every notebook.”
+
+p::before { content: "⭐ "; }
+
+12. Grouping Selector (h1, p, div)
+
+👉 Selects many together. Like “clean chairs, tables, and beds.”
+
+h1, p, div { background: lightgray; } --> -->

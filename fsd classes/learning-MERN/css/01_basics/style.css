@@ -1,0 +1,12 @@
+p {
+    background-color: rgb(10, 227, 227);
+}
+button:hover{
+    color: brown;
+    background-color:rebeccapurple;
+    border-radius: 20px;
+    transition-delay: 0.3s;
+}
+/* button::shadow{
+    color: gold;
+} */
